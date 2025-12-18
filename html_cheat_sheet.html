@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Cheat Sheet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><img class="megamanhelmet" src="images/helmet.png" width="40px" height="40px"> HTML Cheat Sheet</h1>
+
+        <nav class="navbar" id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="css_cheat_sheet.html">CSS Cheat Sheet</a></li>
+                <li><a href="javascript_cheat_sheet.html">JavaScript Cheat Sheet</a></li>
+                <li><a href="hobbies_interests.html">Hobbies/Interests</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- container for css purposes -->
+    <div class="container">
+        <h2>This is a somewhat exhaustive cheatsheet for a bunch of HTML-related things.</h2>
+
+        <div class="cheatsheet">
+            <p><a href="https://www.w3schools.com/html/">W3Schools - HTML</a> Useful resource for HTML</p>
+
+            <!-- Tags/Elements -->
+            <h2>Tags/Elements</h2>
+            <div class="descriptionlist">
+                <h3>Common</h3>
+                <dl>
+                    <dt>
+                        &lt;title&gt;
+                    </dt>
+                    <dd>This tag is used for the title of a webpage and is shown in the browser tab.</dd>
+
+                    <dt>
+                        &lt;body&gt;
+                    </dt>
+                    <dd>This tag is used for the body of a document.</dd>
+
+                    <dt>
+                        <span>&lt;!-- --&gt;</span>
+                    </dt>
+                    <dd>This tag is used to create comments in an html document. These do not show up in the browser.</dd>
+
+                    <dt>
+                        &lt;header&gt;
+                    </dt>
+                    <dd>This tag is used for headers in an html document. These are placed at the top of a document's body.</dd>
+
+                    <dt>
+                        &lt;footer&gt;
+                    </dt>
+                    <dd>This tag is used for headers in an html document. These are placed at the bottom of a document's body.</dd>
+
+                    <dt>
+                        &lt;nav&gt;
+                    </dt>
+                    <dd>This tag is used for a set of links used to navigate a website.</dd>
+
+                    <dt>
+                        &lt;h1&gt; to &lt;h6&gt;
+                    </dt>
+                    <dd>These tags are used for headers, each ranked by importance. &lt;h1&gt; is the largest (most important), and progressively gets smaller, going up to &lt;h6&gt;.</dd>
+
+                    <dt>
+                        &lt;p&gt;
+                    </dt>
+                    <dd>This is the paragraph tag. These are used to display text, self-explanatory.</dd>
+
+                    <dt>
+                        &lt;img&gt;
+                    </dt>
+                    <dd>This tag embeds an image into the document. This works with the <span>src attribute</span> in order to actually display an image.</dd>
+
+                    <dt>
+                        &lt;a&gt;
+                    </dt>
+                    <dd>This tag defines hyperlinks within a webpage and are usually inline. The <span>href attribute</span> is most commonly used with this tag.</dd>
+
+                    <dt>
+                        &lt;em&gt; and &lt;strong&gt;
+                    </dt>
+                    <dd>These tags are used with the &lt;p&gt; tag, with em <em>italicising</em> for <em>emphasis</em> and strong <strong>bolding</strong> for <strong>importance</strong> respectively.</dd>
+
+                    <dt>
+                        &lt;div&gt;
+                    </dt>
+                    <dd>This tag is used to divide content within an html document, great for organization. This tag works with the id or class attributes and CSS for styling.</dd>
+
+                    <dt>
+                        &lt;span&gt;
+                    </dt>
+                    <dd>This tag is an inline version of the div tag used with the id or class attributes and CSS for styling.</dd>
+
+                    <dt>
+                        &lt;abbr&gt;
+                    </dt>
+                    <dd>This tag defines an abbreviation or acronym. This is used in tandem with the title attribute to show what said abbreviation or acronym means.</dd>
+
+                    <dt>
+                        &lt;br&gt;
+                    </dt>
+                    <dd>This tag creates a single line break. It can be used inline or by itself.</dd>
+
+                    <dt>
+                        &lt;hr&gt;
+                    </dt>
+                    <dd>This tag creates a horizontal rule used to mark a thematic break.</dd>
+                </dl>
+
+                <!-- Lists and Tables -->
+                <h3>Lists and Tables</h3>
+                <dl>
+                    <dt>
+                        &lt;ul&gt;
+                    </dt>
+                    <dd>This tag is used to create a bulleted list. Works with the &lt;li&gt; tag to create lists.</dd>
+
+                    <dt>
+                        &lt;ol&gt;
+                    </dt>
+                    <dd>This tag is used to create a numbered list. Works with the &lt;li&gt; tag to create lists.</dd>
+
+                    <dt>
+                        &lt;li&gt;
+                    </dt>
+                    <dd>This tag is put inside the &lt;ul&gt; and &lt;ol&gt; tags to create list items.</dd>
+
+                    <dt>
+                        &lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;
+                    </dt>
+                    <dd>These tags work together to create a description list (made of term-description pairs). &lt;dl&gt; creates the list itself, &lt;dt&gt; creates the term, and &lt;dd&gt; creates the description of said term.</dd>
+
+                    <dt>
+                        &lt;table&gt;, &lt;tr&gt;, &lt;td&gt;
+                    </dt>
+                    <dd>These tags work together to create a table, with &lt;table&gt; defining the table. The &lt;tr&gt; tag is used to create a row, and the &lt;td&gt; tag creates cells in said row. This will determine the column amount.</dd>
+
+                    <dt>
+                        &lt;th&gt;
+                    </dt>
+                    <dd>This tag is placed inside the &lt;table&gt; tag. It will create a cell in a row that is used as a column heading.</dd>
+
+                    <dt>
+                        &lt;caption&gt;
+                    </dt>
+                    <dd>This tag is placed inside the &lt;table&gt; tag before any rows are created. It will create a table heading and can be used for accessibility purposes.</dd>
+
+                    <dt>
+                        &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;
+                    </dt>
+                    <dd>These tags group table header, body, and footer content respectively. These can be used with CSS for styling purposes.</dd>
+                </dl>
+            </div>
+            
+            <!-- Attributes -->
+            <h2>Attributes</h2>
+            <div class="descriptionlist">
+                <dl>
+                    <dt>
+                        lang="[language]"
+                    </dt>
+                    <dd>Defines the language of the document. This is placed inside the &lt;html&gt; tag.</dd>
+
+                    <dt>
+                        id="[idname]"
+                    </dt>
+                    <dd>A unique identifier for an element within a document. It MUST be unique within the document. Works with CSS and JavaScript.</dd>
+
+                    <dt>
+                        class="[classname]"
+                    </dt>
+                    <dd>An identifier for specific elements. The same class can be applied to multiple elements. Works with CSS and JavaScript.</dd>
+
+                    <dt>
+                        href="[URL]"
+                    </dt>
+                    <dd>Used with the &lt;a&gt; tag in order to make hyperlinks work. It specifies what URL said hyperlink leads to.</dd>
+
+                    <dt>
+                        target="[value]"
+                    </dt>
+                    <dd>Used in tandem with the href attribute to specify where the linked document should open. "_blank" will open a new browser tab, for example.</dd>
+
+                    <dt>
+                        src="[path]"
+                    </dt>
+                    <dd>Used with the &lt;img&gt; tag to define the path to an image. You can use an external image from another site, or an internal image within your site's files.</dd>
+
+                    <dt>
+                        width="[pixels]"
+                    </dt>
+                    <dd>Sets the width of an image in pixels.</dd>
+
+                    <dt>
+                        height="[pixels]"
+                    </dt>
+                    <dd>Sets the height of an image in pixels.</dd>
+
+                    <dt>
+                        alt="[text]"
+                    </dt>
+                    <dd>If an image can't be displayed, an alternate text description as defined by this attribute will be used instead.</dd>
+
+                    <dt>
+                        style
+                    </dt>
+                    <dd>This attribute lets you set CSS styling directly on an element.</dd>
+
+                    <dt>
+                        title
+                    </dt>
+                    <dd>This displays extra information about an element when hovering over said element.</dd>
+                </dl>
+            </div>
+
+            <!-- Forms -->
+            <h2>Forms</h2>
+            <p>Since tags and attributes are very intertwined in forms, I've decided to put everything about them in a separate list.</p>
+            <div class="descriptionlist">
+                <dl>
+                    <dt>
+                        &lt;form&gt;
+                    </dt>
+                    <dd>This tag is a container for user input elements.</dd>
+
+                    <dt>
+                        action="[file on server]"
+                    </dt>
+                    <dd>Defines the action to be performed once a form is submitted, usually a file on the server.</dd>
+
+                    <dt>
+                        method="[GET or POST]"
+                    </dt>
+                    <dd>Specifies the HTTP method used when submitting form data. GET (which is the default) is used to get information from the form, and POST sends form data.</dd>
+
+                    <dt>
+                        &lt;label&gt;
+                    </dt>
+                    <dd>This tag creates a label for another form element.</dd>
+
+                    <dt>
+                        for="[form element id]"
+                    </dt>
+                    <dd>This attribute is used to connect a label to the id of its associated element within a form.</dd>
+
+                    <dt>
+                        &lt;input&gt;
+                    </dt>
+                    <dd>This tag is the most used part of a form. Works with the attributes seen below.</dd>
+
+                    <dt>
+                        type="[input type]"
+                    </dt>
+                    <dd>The type of element used in the input tag. The possible element types that can be used in this attribute are "text", "radio, "password", "checkbox", "button", "file", "submit", and "reset".</dd>
+
+                    <dt>
+                        name="[name]"
+                    </dt>
+                    <dd>This attribute is used to specify the name of an HTML element, and used as reference when a form's data is submitted.</dd>
+
+                    <dt>
+                        value="[value]"
+                    </dt>
+                    <dd>This attribute specifies an initial value for an input tag. If it's inside the &lt;option&gt; tag, it will specify the value for that option.</dd>
+
+                    <dt>
+                        checked
+                    </dt>
+                    <dd>This attribute is only used for checkboxes or radio buttons, and indicates that they should be selected by default.</dd>
+
+                    <dt>
+                        readonly
+                    </dt>
+                    <dd>This attribute specifies that an input field cannot be changed.</dd>
+
+                    <dt>
+                        disabled
+                    </dt>
+                    <dd>This attribute specifies that an input field cannot be used. The field will not be submitted.</dd>
+
+                    <dt>
+                        placeholder="[value]"
+                    </dt>
+                    <dd>This attribute will display a hint to help a user with what should be inputted.</dd>
+
+                    <dt>
+                        required
+                    </dt>
+                    <dd>Makes an input field required to be filled out in order to be submitted.</dd>
+
+                    <dt>
+                        &lt;select&gt;
+                    </dt>
+                    <dd>This tag creates a drop-down list. Works with the &lt;option&gt; tag.</dd>
+
+                    <dt>
+                        &lt;option&gt;
+                    </dt>
+                    <dd>This tag works with the &lt;select&gt; tag to define the available options within a drop-down list.</dd>
+
+                    <dt>
+                        selected
+                    </dt>
+                    <dd>This attribute is placed inside an &lt;option&gt; tag, and will be set as the default value for a drop-down menu.</dd>
+
+                    <dt>
+                        &lt;textarea&gt;
+                    </dt>
+                    <dd>This tag creates a multiline text input.</dd>
+
+                    <dt>
+                        rows="[number]", cols="[number]"
+                    </dt>
+                    <dd>These attributes set the size of a &lt;textarea&gt;, with rows as height and cols as width, respectively.</dd>
+
+                    <dt>
+                        type="submit"
+                    </dt>
+                    <dd>This is a required attribute. Once used, all form data will be sent to the web server as specified.</dd>
+
+                    <dt>
+                        type="reset"
+                    </dt>
+                    <dd>This attribute will completely clear all form data.</dd>
+                </dl>
+            </div>
+        </div>
+    </div>
+
+    <button id="toTop" title="Go back to the top of the page" onclick="jumpToTop()">Jump to top</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>

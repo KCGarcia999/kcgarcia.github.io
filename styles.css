@@ -1,22 +1,140 @@
+/* general */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f0f0f0;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+    font-family: 'Calibri', sans-serif;
+    background-color: #6BC1FF;
+    font-size: 1.3em;
 }
 
 .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* header */
+header > h1 {
+    background-color: #fe8732;
+    padding: 0.5em;
+    border-radius: 0.4em;
+    font-size: 2em;
+}
+
+header > h1 > img {
+    position: relative;
+    top: 0.15em;
+    size: 1em;
+}
+
+/* navbar stuff */
+.navbar > ul {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    list-style-type: none;
+    background-color: #0094FF;
+    font-size: 1.5em;
+    border-radius: 0.4em;
+}
+
+.navbar li {
+    display: inline-block;
     text-align: center;
+    max-width: 10em;
+    padding-left:2em;
+    padding-right:2em;
+    padding-top: 0.5em;
+    padding-bottom: 0.5em;
 }
 
-h1 {
-    color: red;
-    font-size: 36px;
+.navbar li a:link {
+    color: #000000;
+    text-decoration: none;
 }
 
-p {
-    color: #666;
-    font-size: 18px;
+.navbar li a:visited {
+    color: #000000;
+}
+
+.navbar li:hover {
+    background-color: #0066af;
+    transition: 0.25s;
+}
+
+#toTop {
+    display: none;
+    position: fixed;
+    bottom: 1em;
+    right: 1em;
+    border: none;
+    outline: none;
+    background-color: #fe8732;
+    padding: 1.2em;
+    border-radius: 0.3em;
+    cursor: pointer;
+    font-size: 0.9em;
+    z-index: auto;
+}
+
+#toTop:hover {
+    background-color: #cb6b27;
+    transition: 0.25s;
+}
+
+/* description list things */
+.descriptionlist {
+    background-color: #0094FF;
+    padding: 1em;
+    border-radius: 1em;
+}
+
+dt, dd {
+    padding: 0.2em;
+    background-color: #fe8732;
+    margin-top: 0.2em;
+}
+
+dt {
+    border-top-left-radius: 0.5em;
+    border-top-right-radius: 0.5em;
+}
+
+dd {
+    margin-left: 0em;
+    position: relative;
+    top: -0.2em;
+    border-bottom-left-radius: 0.5em;
+    border-bottom-right-radius: 0.5em;
+}
+
+/* random element classes */
+.homepage {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-evenly;
+    cursor: pointer;
+}
+
+.hobbies {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+/* embedded videos */
+.videos {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+iframe {
+    padding: 0.5em;
+    background-color: #fe8732;
+    border-radius: 1em;
 }

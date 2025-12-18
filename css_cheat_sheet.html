@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Cheat Sheet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><img class="megamanhelmet" src="images/helmet.png" width="40px" height="40px"> CSS Cheat Sheet</h1>
+
+        <nav class="navbar" id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html_cheat_sheet.html">HTML Cheat Sheet</a></li>
+                <li><a href="javascript_cheat_sheet.html">JavaScript Cheat Sheet</a></li>
+                <li><a href="hobbies_interests.html">Hobbies/Interests</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- container for css purposes -->
+    <div class="container">
+        <h2>This is a cheatsheet for a bunch of CSS-related things.</h2>
+
+        <div class="cheatsheet">
+            <h2>A couple links to some useful CSS stuff:</h2>
+            <ul>
+                <li><a href="https://css-tricks.com/guides/">CSS-Tricks</a> (leads to the guides page)</li>
+                <li><a href="https://www.w3schools.com/css/">W3Schools - CSS</a> Useful resource for CSS</li>
+            </ul>
+
+            <h2>Parent, child, sibling, descendant</h2>
+            <p>A snippet of HTML code that denotes what's a parent, child, sibling or descendant:</p>
+            <img src="images/css_whats_what.png" alt="Image of HTML code.">
+
+            <h2>Selectors</h2>
+            <div class="descriptionlist">
+                <h3></h3>
+                <dl>
+                    <dt>Universal</dt>
+                    <dd>Target EVERYTHING. Good for debugging, bad for performance. Done with the * symbol.</dd>
+
+                    <dt>Elements</dt>
+                    <dd>Target all elements of one type. Done by using the tag name of an element (e.g. h1).</dd>
+
+                    <dt>Descendant</dt>
+                    <dd>Target all descendants of an element. Done by using a space between selectors (e.g. div p).</dd>
+
+                    <dt>Child</dt>
+                    <dd>Target elements that are the direct child of another. Done with the &gt; symbol (e.g. div &gt; ul).</dd>
+
+                    <dt>Sibling</dt>
+                    <dd>Target an element that is the sibling of another. Done with the + symbol (e.g. h2 + p).</dd>
+
+                    <dt>ID</dt>
+                    <dd>Target an element by ID. Done with the # symbol and the element's id (#[idname]).</dd>
+
+                    <dt>Class</dt>
+                    <dd>Target all elements with a class name. Done with the . symbol and the class name (.[classname]).</dd>
+
+                    <dt>Pseudo-Class</dt>
+                    <dd>Deals with specific circumstances not covered by HTML, such as when a link has already been clicked. Done with the : symbol (e.g. a:visited).</dd>
+                </dl>
+
+                <h3>"nth child" Pseudo-Class Selectors</h3>
+                <p>
+                    These are used to select specific elements based on their relative position among their siblings.
+                    "x" represents an integer or even/odd, which is the numbered item in the list.
+                </p>
+                <dl>
+                    <dt>element:nth-child(x)</dt>
+                    <dd>Selects any element that is the "nth" child of its parent.</dd>
+
+                    <dt>element:nth-last-child(x)</dt>
+                    <dd>Selects every element that is the "nth" child of its parent, counting from the last child.</dd>
+
+                    <dt>element:nth-of-type(x)</dt>
+                    <dd>Selects any element that is the "nth" child of the same tag name of its parent.</dd>
+
+                    <dt>element:nth-last-of-type(x)</dt>
+                    <dd>Selects any element that is the "nth" child of the same tag name of its parent, counting from the last child.</dd>
+
+                    <dt>element:first-child</dt>
+                    <dd>Selects the first child of the parent.</dd>
+
+                    <dt>element:last-child</dt>
+                    <dd>Selects the last child of the parent.</dd>
+
+                </dl>
+            </div>
+
+            <h2>Properties</h2>
+            <div class="descriptionlist">
+                <dl>
+                    <dt>color, background-color</dt>
+                    <dd>This property sets the color or background color of an element. Most of the time color values are done via Hexadecimal (e.g. FF6A00).</dd>
+
+                    <dt>display</dt>
+                    <dd>This property specifies what type of rendering box should be used for an element. "flex" is usually best.</dd>
+
+                    <dt>padding</dt>
+                    <dd>This property creates space around an element's content within defined borders.</dd>
+
+                    <dt>position</dt>
+                    <dd>This property specifies the positioning type of an element (e.g. static, relative, absolute, fixed).</dd>
+
+                    <dt>margin</dt>
+                    <dd>This property creates space around elements outside defined borders. Each side of an element (top, bottom, right, left) can have its own margin.</dd>
+                </dl>
+            </div>
+
+            <h2>Relative Units</h2>
+            <p>In CSS, there are several kinds of units to express lengths. Absolute units, such as cm, in, and px, are not recommended for use since screen sizes can and will vary. Below is a list of common relative units:</p>
+            <div class="descriptionlist">
+                <dl>
+                    <dt>em</dt>
+                    <dd>This unit scales relative to the font size of an element (1em is 1x font size, 2em is 2x, and so on).</dd>
+
+                    <dt>rem</dt>
+                    <dd>This unit scales relative to the font size of the root element (in most if not all cases, it is &lt;html&gt; that is the root element).</dd>
+
+                    <dt>vw, vh</dt>
+                    <dd>This unit scales relative to 1% of the viewport's (browser's) width and height respectively.</dd>
+
+                    <dt>vmin, vmax</dt>
+                    <dd>This unit scales relative to 1% of the viewport's smaller and larger dimensions respectively.</dd>
+
+                    <dt>%</dt>
+                    <dd>This unit scales relative to the scale of the parent element.</dd>
+                </dl>
+            </div>
+        </div> 
+    </div>
+
+    <button id="toTop" title="Go back to the top of the page" onclick="jumpToTop()">Jump to top</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>

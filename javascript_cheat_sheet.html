@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Cheat Sheet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1><img class="megamanhelmet" src="images/helmet.png" width="40px" height="40px"> JavaScript Cheat Sheet</h1>
+
+        <nav class="navbar" id="navbar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="html_cheat_sheet.html">HTML Cheat Sheet</a></li>
+                <li><a href="css_cheat_sheet.html">CSS Cheat Sheet</a></li>
+                <li><a href="hobbies_interests.html">Hobbies/Interests</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- container for css purposes -->
+    <div class="container">
+        <h2>This is a cheatsheet for a bunch of JavaScript-related things.</h2>
+
+        <div class="cheatsheet">
+            <p><a href="https://www.w3schools.com/Js/">W3Schools - JavaScript</a> Useful resource for JavaScript</p>
+            <div class="descriptionlist">
+                <dl>
+                    <dt>Functions</dt>
+                    <dd>Functions are blocks of code designed to do a particular task when called.</dd>
+
+                    <dt>While loops</dt>
+                    <dd>A while loop repeats a block of code while a condition is true (e.g. while(i &lt; 10)). A while loop will check at the start of an iteration, and a do while loop will check at the end.</dd>
+
+                    <dt>For loops</dt>
+                    <dd>For loops iterate through a block of code for a specific number of times. For in loops iterate through an object's properties. For of loops iterate through the values of an iterable object.</dd>
+
+                    <dt>Arrays</dt>
+                    <dd>Arrays are variables that can hold multiple values (e.g. arr = [1,2,3,4,5]).</dd>
+
+                    <dt>Objects</dt>
+                    <dd>Objects are unordered collections of data that can hold properties and methods.</dd>
+
+                    <dt>document.getElementById();</dt>
+                    <dd>This is a method that searches for an HTML element by its id attribute. If the element is not found, it will return null.</dd>
+
+                    <dt>document.getElementsByClassName();</dt>
+                    <dd>This is a method that searches for all HTML elements by their class attribute. All elements will be returned in an array.</dd>
+
+                    <dt>document.getElementsByTagName();</dt>
+                    <dd>This is a method that searches for all HTML elements by their tag name. All elements will be returned in an array.</dd>
+
+                    <dt>[element].innerHTML</dt>
+                    <dd>This method displays data by changing the HTML within an element.</dd>
+
+                    <dt>console.log();</dt>
+                    <dd>This method displays data in the console.</dd>
+
+                    <dt>alert();</dt>
+                    <dd>This method displays data in a pop-up box.</dd>
+
+                    <dt>.addEventListener("event", function);</dt>
+                    <dd>This checks for a specific event occuring within the HTML, then calls a function.</dd>
+
+                    <dt>[string].split(); and [string].join();</dt>
+                    <dd>This method converts strings into arrays and vice versa.</dd>
+
+                    <dt>document.createElement("[element]");</dt>
+                    <dd>This method creates an element tag (e.g. li). This is used to create HTML dynamically.</dd>
+
+                    <dt>.appendChild();</dt>
+                    <dd>This method appends an element as the last child of another (e.g. append a list element (li) to an unordered list (ul)). This is used to create HTML dynamically.</dd>
+                </dl>
+            </div> 
+        </div>
+    </div>
+
+    <button id="toTop" title="Go back to the top of the page" onclick="jumpToTop()">Jump to top</button>
+    
+    <script src="script.js"></script>
+</body>
+</html>

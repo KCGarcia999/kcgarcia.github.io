@@ -1,16 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
-  <script src="scripts.js"></script>
-  <title>Website Under Construction</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="container">
-    <h1>Website Under Construction</h1>
-    <p>We're currently working on our website. Please check back soon!</p>
-  </div>
+    <header>
+        <h1><img class="megamanhelmet" src="images/helmet.png" width="40px" height="40px"> Keane Garcia's TECH1101 Final Project</h1>
+
+        <nav class="navbar" id="navbar">
+            <ul>
+                <li><a href="html_cheat_sheet.html">HTML Cheat Sheet</a></li>
+                <li><a href="css_cheat_sheet.html">CSS Cheat Sheet</a></li>
+                <li><a href="javascript_cheat_sheet.html">JavaScript Cheat Sheet</a></li>
+                <li><a href="hobbies_interests.html">Hobbies/Interests</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <h2>Welcome to my website's home page!</h2>
+        <p>You can use the navbar above or click on one of the images below to get around:</p>
+
+        <div class="homepage">
+            <a href="html_cheat_sheet.html"><img width="580" height="435" src="images/homepage_html.png"></a>
+            <a href="css_cheat_sheet.html"><img width="580" height="435" src="images/homepage_css.png"></a>
+            <a href="javascript_cheat_sheet.html"><img width="580" height="435" src="images/homepage_js.png"></a>
+            <a href="hobbies_interests.html"><img width="580" height="435" src="images/homepage_hobbies.png"></a>
+        </div>
+    </div>
+
+    <button id="toTop" title="Go back to the top of the page" onclick="jumpToTop()">Jump to top</button>
+    
+    <script src="script.js"></script>
 </body>
 </html>
